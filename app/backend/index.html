@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test</title>
+</head>
+<script>
+    function Signup(e){
+        e.preventDefault();
+        const username = document.querySelector('username').value;
+        const email = document.querySelector('email').value;
+        const password = document.querySelector('password').value;  
+
+        console.log(username, email, password);
+    }
+</script>
+<body>
+    <!--Signup and Login-->
+    <form method="post" onsubmit=return Signup()>
+        <input type="text" name="username" placeholder="Enter the Username"/>
+        <input type="email" name="email" placeholder="Enter the Email" />
+        <input type="password" name="password" placeholder="Enter the Password" />
+        <button>Submit</button>
+    </form>
+</body>
+</html>
+
+
